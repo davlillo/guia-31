@@ -1,0 +1,34 @@
+{
+    "@attributes": {
+        "nombre": "El Salvador"
+    },
+    "departamento": [
+        {
+            "@attributes": {
+                "id": "1",
+                "nombre": "San Salvador"
+            },
+            "cabecera": "San Salvador",
+            "habitantes": "1,700,000",
+            "altura": "545 MSNM"
+        },
+        {
+            "@attributes": {
+                "id": "2",
+                "nombre": "Morazan"
+            },
+            "cabecera": "goterar",
+            "habitantes": "100,000",
+            "altura": "500 MSNM"
+        },
+        {
+            "@attributes": {
+                "id": "3",
+                "nombre": "san miguel"
+            },
+            "cabecera": "san miguel",
+            "habitantes": "100,000",
+            "altura": "300 MSNM"
+        }
+    ]
+}

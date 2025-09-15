@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml-stylesheet type="text/css" href="hg23008-ejercicio2b.css" ?>
+<!-- ejemplo2.xml  hg23008 -->
+<pais nombre="El Salvador">
+  <departamento id="1" nombre="San Salvador">
+  <cabecera>San Salvador</cabecera>
+  <habitantes>1,700,000</habitantes>
+  <altura>545 MSNM</altura>
+  </departamento>
+  <departamento id="2" nombre="Morazan">
+  <cabecera>goterar</cabecera>
+  <habitantes>100,000</habitantes>
+  <altura>500 MSNM</altura>
+  </departamento>
+  <departamento id="3" nombre="san miguel">
+  <cabecera>san miguel</cabecera>
+  <habitantes>100,000</habitantes>
+  <altura>300 MSNM</altura>
+  </departamento>
+</pais>

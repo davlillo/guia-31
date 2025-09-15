@@ -1,0 +1,26 @@
+{
+    "ficha": [
+        {
+            "@attributes": {
+                "id": "1",
+                "fechaingreso": "1/11/2012"
+            },
+            "nombre": "sergio",
+            "apellido": "hernandez",
+            "direccion": "segundo montes, morazan"
+        },
+        {
+            "@attributes": {
+                "id": "2",
+                "fechaingreso": "1/11/2012"
+            },
+            "telefono": "77354999",
+            "email": "tu@correo.com",
+            "website": {
+                "@attributes": {
+                    "url": "https://mysite.com"
+                }
+            }
+        }
+    ]
+}
